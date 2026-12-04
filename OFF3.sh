@@ -1,7 +1,7 @@
 #!/system/bin/sh
 # TRINITY_X Swap Script — Pure swap, no permission changes
 
-ORIGINAL="/data/user/0/com.garena.game.ffi/files/contentcache/Compulsory/android/gameassetbundles/cache_res.0fNB3oXqZOJRyvBVnID6F8UK2IM~3D"
+ORIGINAL="/data/user/0/com.garena.game.ffi/files/contentcache/Compulsory/android/gameassetbundles/avatar/assetindexer.JmRaFcMzOTGGfaDFykNaobjaaSw~3D"
 BACKUP="$ORIGINAL.bak"
 TMP="$ORIGINAL.tmp"
 
